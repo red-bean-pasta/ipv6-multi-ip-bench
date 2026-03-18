@@ -1,4 +1,4 @@
-# ipv6-download-benchmarker
+# ipv6-download-bench
 A simple Bash script that benchmarks multiple IPv6 addresses on the same server and find the fastest one for downloads.
 
 ---
@@ -69,17 +69,17 @@ In these cases, the script will redirect you to an SSH session to fix issues man
 
 ## Quick Start
 ```bash
-git clone https://github.com/read-bean-pasta/ipv6-download-benchmarker.git
-cd ipv6-download-benchmarker
-chmod +x ipv6-iperf-benchmarker.sh
+git clone https://github.com/read-bean-pasta/ipv6-download-bench.git
+cd ipv6-download-bench
+chmod +x benchmark-ipv6-download.sh
 ```
 Run in interactive mode:
 ```bash
-./ipv6-iperf-benchmarker.sh
+./benchmark-ipv6-download.sh
 ```
 Show available CLI options:
 ```bash
-./ipv6-iperf-benchmarker.sh --help
+./benchmark-ipv6-download.sh --help
 ```
 
 ---
